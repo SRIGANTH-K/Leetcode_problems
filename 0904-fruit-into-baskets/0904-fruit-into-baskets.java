@@ -1,30 +1,27 @@
-
-import java.util.HashMap;
-import java.util.Map;
-
 class Solution {
     public int totalFruit(int[] fruits) {
-        Map<Integer, Integer> count = new HashMap<>();
-        int left = 0;
-        int maxFruits = 0;
-
-        for (int right = 0; right < fruits.length; right++) {
-            // Increment count of the current fruit
-            count.put(fruits[right], count.getOrDefault(fruits[right], 0) + 1);
-
-            // If we exceed 2 distinct fruit types, shrink window from left
-            while (count.size() > 2) {
-                count.put(fruits[left], count.get(fruits[left]) - 1);
-                if (count.get(fruits[left]) == 0) {
-                    count.remove(fruits[left]);
+        int n = fruits.length;
+        int k = 2;
+        HashMap<Integer, Integer> hs = new HashMap<>();
+        int i=0, j=0;
+        int ans =-1;
+        hs.put(fruits[0],1);
+        while (j<n-1){
+            if(hs.size() <= k){
+                ans = Math.max(ans, j-i+1);
+                j++;
+                hs.put(fruits[j], hs.getOrDefault(fruits[j],0)+1);
+            }else if(hs.size() > k){
+                hs.put(fruits[i], hs.getOrDefault(fruits[i],0)-1);
+                if(hs.get(fruits[i])==0){
+                    hs.remove(fruits[i]);
                 }
-                left++;
+                i++;
             }
-
-            // Update maximum window size
-            maxFruits = Math.max(maxFruits, right - left + 1);
         }
-
-        return maxFruits;
+        if(hs.size() <= k){
+            ans = Math.max(ans, j-i+1);
+        }
+        return ans;
     }
 }
