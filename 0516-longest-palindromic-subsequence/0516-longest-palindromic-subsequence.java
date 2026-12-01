@@ -14,7 +14,10 @@ class Solution {
     public int longestPalindromeSubseq(String s) {
         int n = s.length();
         int m = s.length();
-        String s2 = new StringBuilder(s).reverse().toString();
+        String s2 = "";
+        for (int i=s.length()-1; i>=0; i--){
+            s2+=s.charAt(i);
+        }
         int[][] dp = new int[n+1][m+1];
         for(int i=0; i<=n; i++){
             Arrays.fill(dp[i],-1);
