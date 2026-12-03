@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0238-product-of-array-except-self) |
 | [0322-coin-change](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0322-coin-change) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0322-coin-change) |
 | [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
@@ -312,9 +315,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
 ## Graph Theory
 |  |
 | ------- |
 | [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
