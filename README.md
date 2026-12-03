@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0322-coin-change) |
+| [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
 | ------- |
@@ -307,4 +309,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1143-longest-common-subsequence) |
+## Union-Find
+|  |
+| ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
+## Graph Theory
+|  |
+| ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
 <!---LeetCode Topics End-->
