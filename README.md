@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0443-string-compression](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0443-string-compression) |
 | [0516-longest-palindromic-subsequence](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
