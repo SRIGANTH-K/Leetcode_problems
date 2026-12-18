@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
+| [1002-find-common-characters](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1002-find-common-characters) |
 ## String
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
+| [1002-find-common-characters](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1143-longest-common-subsequence) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0994-rotting-oranges) |
+| [1002-find-common-characters](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1002-find-common-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Trie
