@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0767-reorganize-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0767-reorganize-string) |
+| [0817-linked-list-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0817-linked-list-components) |
 | [0904-fruit-into-baskets](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0733-flood-fill](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0733-flood-fill) |
+| [0817-linked-list-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0445-add-two-numbers-ii) |
+| [0817-linked-list-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
