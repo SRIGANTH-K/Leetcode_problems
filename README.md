@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0767-reorganize-string) |
+| [0784-letter-case-permutation](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0784-letter-case-permutation) |
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1021-remove-outermost-parentheses) |
@@ -328,11 +329,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0231-power-of-two) |
+| [0784-letter-case-permutation](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0784-letter-case-permutation) |
 ## Backtracking
 |  |
 | ------- |
 | [0078-subsets](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0494-target-sum) |
+| [0784-letter-case-permutation](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0784-letter-case-permutation) |
 ## String Matching
 |  |
 | ------- |
