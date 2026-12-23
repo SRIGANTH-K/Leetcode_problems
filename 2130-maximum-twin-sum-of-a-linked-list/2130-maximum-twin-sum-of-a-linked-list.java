@@ -10,23 +10,36 @@
  */
 class Solution {
     public int pairSum(ListNode head) {
-        Stack<Integer> st = new Stack<>();
-        ListNode temp = head;
-        int count = 0; 
-        while(temp != null){
-            st.push(temp.val);
-            temp = temp.next;
-            count++;
+        ListNode slow=head;
+        ListNode fast=head;
+
+        while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
         }
-        int n=count/2;
-        int currsum = 0;
-        int maxsum = 0;
-        ListNode curr = head;
-        for(int i=0;i<n;i++){
-            currsum = curr.val + st.pop();
-            maxsum = Math.max(currsum,maxsum);
-            curr = curr.next;
+
+        ListNode prev=null;
+        ListNode curr=slow;
+
+        while(curr!=null){
+            ListNode next=curr.next;
+            curr.next=prev;
+            prev=curr;
+            curr=next;
         }
-        return maxsum;
+
+        ListNode first=head;
+        ListNode second=prev;
+        int maxSum=0;
+
+        while(second!=null){
+         int sum=first.val+second.val;
+
+         maxSum=Math.max(sum,maxSum);
+
+         first=first.next;
+         second=second.next;
+        }
+         return maxSum;
     }
 }
