@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
+| [0763-partition-labels](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0767-reorganize-string) |
 | [0817-linked-list-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0817-linked-list-components) |
 | [0890-find-and-replace-pattern](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0890-find-and-replace-pattern) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0767-reorganize-string) |
 | [0784-letter-case-permutation](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0784-letter-case-permutation) |
 | [0890-find-and-replace-pattern](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0890-find-and-replace-pattern) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Greedy
@@ -142,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0767-reorganize-string) |
 | [1328-break-a-palindrome](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1328-break-a-palindrome) |
 ## Binary Search
