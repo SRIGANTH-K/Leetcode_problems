@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0929-unique-email-addresses) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
 | [1002-find-common-characters](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1002-find-common-characters) |
+| [2405-optimal-partition-of-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2405-optimal-partition-of-string) |
 ## String
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1328-break-a-palindrome](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1328-break-a-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1513-number-of-substrings-with-only-1s) |
+| [2405-optimal-partition-of-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2405-optimal-partition-of-string) |
 ## Sorting
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0767-reorganize-string) |
 | [1328-break-a-palindrome](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/1328-break-a-palindrome) |
+| [2405-optimal-partition-of-string](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2405-optimal-partition-of-string) |
 ## Binary Search
 |  |
 | ------- |
