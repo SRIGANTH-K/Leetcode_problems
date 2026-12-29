@@ -1,54 +1,46 @@
 class Solution {
+
+    private static final int[][] DIRECTIONS = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}};
+    private static final char O = 'O';
+    private static final char X = 'X';
+
     public void solve(char[][] board) {
-        if (board == null || board.length == 0) {
-            return;
+        var m = board.length;
+        var n = board[0].length;
+
+        var seen = new boolean[m][n];
+        var lastRow = m - 1;
+        var lastCol = n - 1;
+
+        for (var row = 0; row < m; row++) {
+            dfs(board, row, 0, seen);
+            dfs(board, row, lastCol, seen);
         }
 
-        int m = board.length;
-        int n = board[0].length;
-
-        // 1. Check first and last columns for border 'O's
-        for (int i = 0; i < m; i++) {
-            if (board[i][0] == 'O') {
-                dfs(board, i, 0, m, n);
-            }
-            if (board[i][n - 1] == 'O') {
-                dfs(board, i, n - 1, m, n);
-            }
+        for (var col = 1; col < lastCol; col++) {
+            dfs(board, 0, col, seen);
+            dfs(board, lastRow, col, seen);
         }
 
-        // 2. Check first and last rows for border 'O's
-        for (int j = 0; j < n; j++) {
-            if (board[0][j] == 'O') {
-                dfs(board, 0, j, m, n);
-            }
-            if (board[m - 1][j] == 'O') {
-                dfs(board, m - 1, j, m, n);
-            }
-        }
-
-        // 3. Flip surrounded 'O's to 'X', and restore safe '#' back to 'O'
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                if (board[i][j] == 'O') {
-                    board[i][j] = 'X';
-                } else if (board[i][j] == '#') {
-                    board[i][j] = 'O';
+        for (var row = 1; row < lastRow; row++) {
+            for (var col = 1; col < lastCol; col++) {
+                if (board[row][col] == O && !seen[row][col]) {
+                    board[row][col] = X;
                 }
             }
         }
     }
 
-    private void dfs(char[][] board, int r, int c, int m, int n) {
-        if (r < 0 || c < 0 || r >= m || c >= n || board[r][c] != 'O') {
-            return;
+    private void dfs(char[][] board, int row, int col, boolean[][] seen) {
+        if (row < 0 || row == board.length) return;
+        if (col < 0 || col == board[0].length) return;
+        if (seen[row][col]) return;
+        if (board[row][col] == X) return;
+
+        seen[row][col] = true;
+
+        for (var direction : DIRECTIONS) {
+            dfs(board, row + direction[0], col + direction[1], seen);
         }
-
-        board[r][c] = '#';
-
-        dfs(board, r + 1, c, m, n);
-        dfs(board, r - 1, c, m, n);
-        dfs(board, r, c + 1, m, n);
-        dfs(board, r, c - 1, m, n);
     }
 }
