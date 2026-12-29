@@ -1,46 +1,36 @@
 class Solution {
-
-    private static final int[][] DIRECTIONS = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}};
-    private static final char O = 'O';
-    private static final char X = 'X';
-
     public void solve(char[][] board) {
-        var m = board.length;
-        var n = board[0].length;
-
-        var seen = new boolean[m][n];
-        var lastRow = m - 1;
-        var lastCol = n - 1;
-
-        for (var row = 0; row < m; row++) {
-            dfs(board, row, 0, seen);
-            dfs(board, row, lastCol, seen);
+        int n = board.length;
+        int m = board[0].length;
+        for(int i=0;i<n;i++){
+            dfs(board,i,0);
+            dfs(board,i,m-1);
         }
-
-        for (var col = 1; col < lastCol; col++) {
-            dfs(board, 0, col, seen);
-            dfs(board, lastRow, col, seen);
+        for(int j=0;j<m;j++){
+            dfs(board,0,j);
+            dfs(board,n-1,j);
         }
-
-        for (var row = 1; row < lastRow; row++) {
-            for (var col = 1; col < lastCol; col++) {
-                if (board[row][col] == O && !seen[row][col]) {
-                    board[row][col] = X;
+        for(int k=0;k<n;k++){
+            for(int l=0;l<m;l++){
+                if(board[k][l] == 'O'){
+                    board[k][l] = 'X';
+                }else if(board[k][l] == 'S'){
+                    board[k][l] = 'O';
                 }
             }
         }
     }
-
-    private void dfs(char[][] board, int row, int col, boolean[][] seen) {
-        if (row < 0 || row == board.length) return;
-        if (col < 0 || col == board[0].length) return;
-        if (seen[row][col]) return;
-        if (board[row][col] == X) return;
-
-        seen[row][col] = true;
-
-        for (var direction : DIRECTIONS) {
-            dfs(board, row + direction[0], col + direction[1], seen);
+    public void dfs(char[][] board, int i, int j){
+        int n = board.length;
+        int m = board[0].length;
+        if(i<0 || j<0 || i>=n || j>=m || board[i][j] != 'O'){
+            return;
+        }else{
+            board[i][j] = 'S';
+            dfs(board, i,j+1);
+            dfs(board, i+1,j);
+            dfs(board, i-1,j);
+            dfs(board, i,j-1);
         }
     }
 }
