@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0078-subsets) |
+| [0130-surrounded-regions](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0112-path-sum) |
+| [0130-surrounded-regions](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0112-path-sum) |
+| [0130-surrounded-regions](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0322-coin-change) |
@@ -381,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/2685-count-the-number-of-complete-components) |
 ## Graph Theory
@@ -390,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/SRIGANTH-K/Leetcode_problems/tree/master/0994-rotting-oranges) |
