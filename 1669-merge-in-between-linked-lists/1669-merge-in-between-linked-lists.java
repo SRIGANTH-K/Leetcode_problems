@@ -9,18 +9,34 @@
  * }
  */
 class Solution {
+    public ListNode breakk;
+    public ListNode last;
     public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) {
-        ListNode x=list1;
-        ListNode k=list1;
-        ListNode l=list2;
-        for(int i=0;i<a-1;i++)
-           x=x.next;
-        for(int i=0;i<b;i++)
-           k=k.next;
-        x.next=list2;
-        while(l.next!=null)
-           l=l.next;
-        l.next=k.next;
+        int toRemove = b-a+1;
+        int counta = 0;
+        ListNode prev = null;
+        ListNode currl1 = list1;
+        while(currl1 != null){
+            prev = currl1;
+            currl1 = currl1.next;
+            counta++;
+            if(counta==a){               
+                break;
+            }
+        }
+        breakk = prev;
+        last = breakk;
+        while(toRemove>=0){
+            last = last.next;
+            toRemove--;
+        }
+        breakk.next = list2;
+        ListNode currl2 = breakk.next;
+        while(list2 != null){
+            currl2 = list2;
+            list2 = list2.next;
+        }
+        currl2.next = last;
         return list1;
     }
 }
