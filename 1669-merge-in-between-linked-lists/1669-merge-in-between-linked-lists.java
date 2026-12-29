@@ -9,13 +9,13 @@
  * }
  */
 class Solution {
-    public ListNode breakk;
-    public ListNode last;
     public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) {
         int toRemove = b-a+1;
         int counta = 0;
         ListNode prev = null;
         ListNode currl1 = list1;
+        ListNode breakk;
+        ListNode last;
         while(currl1 != null){
             prev = currl1;
             currl1 = currl1.next;
